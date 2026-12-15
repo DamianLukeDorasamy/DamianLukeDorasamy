@@ -24,5 +24,5 @@ Built with Next.js, React, TypeScript, Tailwind, SQLite and Drizzle, with unit a
 
 ## Contact
 
-- LinkedIn: [damian-luke-dorasamy](https://www.linkedin.com/in/damian-luke-dorasamy-b83460294)
+- LinkedIn: [damianlukedorasamy](https://www.linkedin.com/in/damianlukedorasamy)
 - Studio: [ldindustries.co.za](https://www.ldindustries.co.za)
