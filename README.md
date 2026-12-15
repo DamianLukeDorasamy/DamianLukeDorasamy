@@ -1,6 +1,6 @@
 # Hi, I'm Damian Luke Dorasamy
 
-I build web apps for small businesses. I study application development at The IIE Emeris in South Africa and run [LD Industries](https://ldindustries.co.za), a small software studio.
+I build web apps for small businesses. I study application development at The IIE Emeris in South Africa and run [LD Industries](https://www.ldindustries.co.za), a small software studio.
 
 Looking for: junior developer roles, and software projects for small businesses through LD Industries.
 
@@ -25,4 +25,4 @@ Built with Next.js, React, TypeScript, Tailwind, SQLite and Drizzle, with unit a
 ## Contact
 
 - LinkedIn: [damian-luke-dorasamy](https://www.linkedin.com/in/damian-luke-dorasamy-b83460294)
-- Studio: [ldindustries.co.za](https://ldindustries.co.za)
+- Studio: [ldindustries.co.za](https://www.ldindustries.co.za)
